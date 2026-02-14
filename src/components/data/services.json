@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "icon": "FaCode",
+    "title": "Full Stack Development",
+    "description": "Build scalable web applications with React, Node.js, Express, and MongoDB. From frontend to backend, I create complete solutions."
+  },
+  {
+    "id": 2,
+    "icon": "FaMobileAlt",
+    "title": "Mobile Apps",
+    "description": "Develop iOS and Android apps using React Native. Cross-platform solutions that work seamlessly on all devices."
+  },
+  {
+    "id": 3,
+    "icon": "FaDatabase",
+    "title": "Database Design",
+    "description": "Design and optimize databases for performance. MongoDB, PostgreSQL, Firebase - I choose the best for your needs."
+  },
+  {
+    "id": 4,
+    "icon": "FaCloud",
+    "title": "Cloud Solutions",
+    "description": "Deploy and manage applications on cloud platforms. AWS, Firebase, Heroku - scalable infrastructure for your projects."
+  }
+]

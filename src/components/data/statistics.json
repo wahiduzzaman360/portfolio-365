@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "label": "Years Experience",
+    "value": "3+",
+    "icon": "FaBriefcase"
+  },
+  {
+    "id": 2,
+    "label": "Projects Completed",
+    "value": "15+",
+    "icon": "FaCheckCircle"
+  },
+  {
+    "id": 3,
+    "label": "Happy Clients",
+    "value": "10+",
+    "icon": "FaSmile"
+  },
+  {
+    "id": 4,
+    "label": "Technologies",
+    "value": "20+",
+    "icon": "FaCode"
+  }
+]
